@@ -1,0 +1,18 @@
+{
+  "project_id": "AI_Math_Q2_Strike_2026",
+  "protocol": "OpenAI-Claude-Danus-v1",
+  "rules": {
+    "allowed_statuses": ["EXTERNAL_THEOREM", "CONJECTURED", "DISPROVED", "CAS_CERTIFIED", "PROVED"],
+    "dependency_gate": "A PROVED node may ONLY depend on EXTERNAL_THEOREM (with exact paper/theorem citation) or PROVED/CAS_CERTIFIED nodes verified by a standalone stateless script over exact arithmetic."
+  },
+  "nodes": [
+    {
+      "id": "EXT-001",
+      "status": "EXTERNAL_THEOREM",
+      "statement": "Proposition 7.19 of Weinreich (arXiv:2512.10062): If an iterable lattice map T on (P^N)^Z restricts to an iterable map T^{(n)} on n-periodic polygons with lambda_1(T^{(n)}) >= deg(T), then lambda_1(T) = lambda_1(T^{(n)}) = deg(T).",
+      "source": "arXiv:2512.10062v1, Section 7.5, Proposition 7.19",
+      "dependencies": [],
+      "verification_artifact": "papers/2512.10062_source_tex/"
+    }
+  ]
+}

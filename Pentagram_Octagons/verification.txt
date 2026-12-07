@@ -1,0 +1,15 @@
+Python 3.14.7 / SymPy 1.14.0
+1. Cross products give two coprime sextic triples. G = S o F.
+2. Generic resultant has the specified fixed factors and residual cubic.
+   At (7,11) its primitive part is 213498*y**3 - 211296*y**2 - 25870*y + 203
+3. gcd(J_F,J_G) = B K_+ K_- up to scalar. Tangent gcd on B is 1.
+   Both conjugate cubics land on the regular two-cycle.
+   All three multiplicities are 2. No coordinate side divides K_+ K_-.
+4. The orbit contains 128 ordered residue classes, disjoint from the old orbit.
+   Density among all integer quadruples: 128/4096 = 1/32.
+5. Periodic differentials at the rational test configuration:
+   n=8, offsets=(0, 1, 2, 5), det(dT) mod 101 = 81.
+   n=16, offsets=(0, 1, 2, 13), det(dT) mod 101 = 90.
+   n=24, offsets=(0, 1, 2, 13), det(dT) mod 101 = 91.
+6. Direct iteration on a line over F_1009: [6, 24, 96, 384]
+ALL EXACT CERTIFICATES PASSED

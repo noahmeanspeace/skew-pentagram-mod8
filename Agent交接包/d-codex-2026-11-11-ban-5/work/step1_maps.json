@@ -1,0 +1,580 @@
+{
+  "C8_RS_maps": {
+    "T_0_2_1_4_baseline": {
+      "parameters": [
+        0,
+        2,
+        1,
+        4
+      ],
+      "z_symmetry_class_distinct_from_baseline": false,
+      "algebraic_degree": 5,
+      "generic_topological_degree": 5,
+      "homogeneous_polynomials_XYZ": [
+        "X**5 + X**4*Z + 2*X**3*Y**2 + 3*X**3*Y*Z - X**3*Z**2 + 2*X**2*Y**3 + 7*X**2*Y**2*Z + 2*X**2*Y*Z**2 - X**2*Z**3 + X*Y**4 + X*Y**3*Z - X*Y**2*Z**2 - X*Y*Z**3 + 2*Y**5 + 4*Y**4*Z + 2*Y**3*Z**2",
+        "-X**4*Y + 2*X**4*Z - 2*X**3*Y**2 + X**3*Y*Z + 4*X**3*Z**2 - 2*X**2*Y**3 + 3*X**2*Y**2*Z + X**2*Y*Z**2 + 2*X**2*Z**3 - 2*X*Y**4 + 3*X*Y**3*Z + 4*X*Y**2*Z**2 - X*Y*Z**3 - Y**5 - Y**4*Z + Y**3*Z**2 + Y**2*Z**3",
+        "X**4*Z - 2*X**3*Y*Z + 3*X**3*Z**2 + 6*X**2*Y**2*Z - 3*X**2*Y*Z**2 + 3*X**2*Z**3 - 2*X*Y**3*Z + 5*X*Y**2*Z**2 + X*Z**4 + 5*Y**4*Z + 3*Y**3*Z**2 - Y**2*Z**3 + Y*Z**4"
+      ],
+      "homogeneous_polynomials_XYZ_factored_Q": [
+        "(X + Y + Z)*(X**4 - X**3*Y + 3*X**2*Y**2 + 4*X**2*Y*Z - X**2*Z**2 - X*Y**3 - X*Y*Z**2 + 2*Y**4 + 2*Y**3*Z)",
+        "-(X + Y + Z)*(X**3*Y - 2*X**3*Z + X**2*Y**2 - 2*X**2*Z**2 + X*Y**3 - 4*X*Y**2*Z + X*Y*Z**2 + Y**4 - Y**2*Z**2)",
+        "Z*(X**2 + X*Z + Y**2 + Y*Z)*(X**2 - 2*X*Y + 2*X*Z + 5*Y**2 - 2*Y*Z + Z**2)"
+      ],
+      "jacobian_lead_const": "-5",
+      "jacobian_Q_factors": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "polynomial_Q": "X + Y + Z"
+        },
+        {
+          "degree": 2,
+          "multiplicity": 1,
+          "polynomial_Q": "X**2 - 2*X*Y + 2*X*Z + 5*Y**2 - 2*Y*Z + Z**2"
+        },
+        {
+          "degree": 9,
+          "multiplicity": 1,
+          "polynomial_Q": "X**9 + 3*X**8*Y - 2*X**8*Z + 2*X**7*Y**2 + 22*X**7*Y*Z - 13*X**7*Z**2 + 6*X**6*Y**3 + 4*X**6*Y**2*Z + 25*X**6*Y*Z**2 - 4*X**6*Z**3 + 58*X**5*Y**3*Z - 9*X**5*Y**2*Z**2 + 12*X**5*Y*Z**3 + 15*X**5*Z**4 + 20*X**4*Y**4*Z + 93*X**4*Y**3*Z**2 + 36*X**4*Y**2*Z**3 + 21*X**4*Y*Z**4 + 6*X**4*Z**5 - 2*X**3*Y**6 + 50*X**3*Y**5*Z + 25*X**3*Y**4*Z**2 - 16*X**3*Y**3*Z**3 + 68*X**3*Y**2*Z**4 + 14*X**3*Y*Z**5 - 3*X**3*Z**6 - 6*X**2*Y**7 + 20*X**2*Y**6*Z + 83*X**2*Y**5*Z**2 + 36*X**2*Y**4*Z**3 + 4*X**2*Y**3*Z**4 + 8*X**2*Y**2*Z**5 - X**2*Y*Z**6 - X*Y**8 + 14*X*Y**7*Z + 21*X*Y**6*Z**2 + 12*X*Y**5*Z**3 + 25*X*Y**4*Z**4 + 22*X*Y**3*Z**5 + 3*X*Y**2*Z**6 - 3*Y**9 + 6*Y**8*Z + 15*Y**7*Z**2 - 4*Y**6*Z**3 - 13*Y**5*Z**4 - 2*Y**4*Z**5 + Y**3*Z**6"
+        }
+      ],
+      "contracted_curves_over_C": [
+        {
+          "degree": 1,
+          "equation": "X + Y + Z = 0",
+          "image_point": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 1,
+          "equation": "X + Y*(-1 - 2*I) + Z = 0",
+          "image_point": "[1 : I : 0]"
+        },
+        {
+          "degree": 1,
+          "equation": "X + Y*(-1 + 2*I) + Z = 0",
+          "image_point": "[1 : -I : 0]"
+        }
+      ],
+      "indeterminacy_point_count": 12,
+      "indeterminacy_multiplicity_sum": 20,
+      "bezout_identity_check": "20 + 5 = 25",
+      "indeterminacy_orbits_Q": [
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X + Y = 0"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 1
+        },
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X**2 + Y**2 = 0"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 2,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 2,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 2,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X + 1 = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 5,
+          "orbit_multiplicity_sum": 5
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X + Y - 1 = 0",
+            "2*Y**2 - 2*Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X + 30*Y**3 - 58*Y**2 + 17*Y - 7 = 0",
+            "5*Y**4 - 18*Y**3 + 19*Y**2 - 6*Y + 2 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 4,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 4
+        }
+      ]
+    },
+    "T_0_1_2_4": {
+      "parameters": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "z_symmetry_class_distinct_from_baseline": true,
+      "algebraic_degree": 5,
+      "generic_topological_degree": 5,
+      "homogeneous_polynomials_XYZ": [
+        "X**5 - 3*X**4*Z + 2*X**3*Y**2 - 3*X**3*Y*Z + 3*X**3*Z**2 - 2*X**2*Y**3 - X**2*Y**2*Z + 2*X**2*Y*Z**2 - X**2*Z**3 + X*Y**4 - X*Y**3*Z + 3*X*Y**2*Z**2 + X*Y*Z**3 - 2*Y**5 + 2*Y**3*Z**2",
+        "-X**4*Y - 2*X**4*Z + 2*X**3*Y**2 + X**3*Y*Z + 4*X**3*Z**2 - 2*X**2*Y**3 - 3*X**2*Y**2*Z + X**2*Y*Z**2 - 2*X**2*Z**3 + 2*X*Y**4 + 3*X*Y**3*Z + 4*X*Y**2*Z**2 - X*Y*Z**3 - Y**5 + Y**4*Z + Y**3*Z**2 - Y**2*Z**3",
+        "X**4*Z + 2*X**3*Y*Z - X**3*Z**2 + 6*X**2*Y**2*Z - X**2*Y*Z**2 - X**2*Z**3 + 2*X*Y**3*Z + X*Y**2*Z**2 + X*Z**4 + 5*Y**4*Z - 7*Y**3*Z**2 + 3*Y**2*Z**3 - Y*Z**4"
+      ],
+      "homogeneous_polynomials_XYZ_factored_Q": [
+        "(X - Y - Z)*(X**4 + X**3*Y - 2*X**3*Z + 3*X**2*Y**2 - 4*X**2*Y*Z + X**2*Z**2 + X*Y**3 - 2*X*Y**2*Z - X*Y*Z**2 + 2*Y**4 - 2*Y**3*Z)",
+        "-(X - Y - Z)*(X**3*Y + 2*X**3*Z - X**2*Y**2 + 2*X**2*Y*Z - 2*X**2*Z**2 + X*Y**3 + 4*X*Y**2*Z - X*Y*Z**2 - Y**4 + 2*Y**3*Z - Y**2*Z**2)",
+        "Z*(X**2 + X*Z + Y**2 - Y*Z)*(X**2 + 2*X*Y - 2*X*Z + 5*Y**2 - 2*Y*Z + Z**2)"
+      ],
+      "jacobian_lead_const": "-5",
+      "jacobian_Q_factors": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "polynomial_Q": "X - Y - Z"
+        },
+        {
+          "degree": 2,
+          "multiplicity": 1,
+          "polynomial_Q": "X**2 + 2*X*Y - 2*X*Z + 5*Y**2 - 2*Y*Z + Z**2"
+        },
+        {
+          "degree": 9,
+          "multiplicity": 1,
+          "polynomial_Q": "X**9 - 3*X**8*Y - 4*X**8*Z + 2*X**7*Y**2 - 18*X**7*Y*Z + X**7*Z**2 - 6*X**6*Y**3 - 12*X**6*Y**2*Z + 29*X**6*Y*Z**2 + 8*X**6*Z**3 - 46*X**5*Y**3*Z + 37*X**5*Y**2*Z**2 - 36*X**5*Y*Z**3 - 5*X**5*Z**4 - 16*X**4*Y**4*Z + 25*X**4*Y**3*Z**2 - 48*X**4*Y**2*Z**3 + 39*X**4*Y*Z**4 - 4*X**4*Z**5 - 2*X**3*Y**6 - 38*X**3*Y**5*Z + 75*X**3*Y**4*Z**2 - 32*X**3*Y**3*Z**3 - 4*X**3*Y**2*Z**4 - 10*X**3*Y*Z**5 + 3*X**3*Z**6 + 6*X**2*Y**7 - 12*X**2*Y**6*Z - 9*X**2*Y**5*Z**2 - 48*X**2*Y**4*Z**3 + 36*X**2*Y**3*Z**4 - 4*X**2*Y**2*Z**5 - X**2*Y*Z**6 - X*Y**8 - 10*X*Y**7*Z + 39*X*Y**6*Z**2 - 36*X*Y**5*Z**3 + 29*X*Y**4*Z**4 - 18*X*Y**3*Z**5 - 3*X*Y**2*Z**6 + 3*Y**9 - 4*Y**8*Z - 5*Y**7*Z**2 + 8*Y**6*Z**3 + Y**5*Z**4 - 4*Y**4*Z**5 + Y**3*Z**6"
+        }
+      ],
+      "contracted_curves_over_C": [
+        {
+          "degree": 1,
+          "equation": "X - Y - Z = 0",
+          "image_point": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 1,
+          "equation": "X + Y*(1 - 2*I) - Z = 0",
+          "image_point": "[1 : I : 0]"
+        },
+        {
+          "degree": 1,
+          "equation": "X + Y*(1 + 2*I) - Z = 0",
+          "image_point": "[1 : -I : 0]"
+        }
+      ],
+      "indeterminacy_point_count": 14,
+      "indeterminacy_multiplicity_sum": 20,
+      "bezout_identity_check": "20 + 5 = 25",
+      "indeterminacy_orbits_Q": [
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X - Y = 0"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 1
+        },
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X**2 + Y**2 = 0"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 2,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y - 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 1
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 2,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X - 1 = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 4,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X - Y - 1 = 0",
+            "Y**2 + Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X - Y + 1 = 0",
+            "2*Y**2 - 2*Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "17*X + 10*Y**3 - 18*Y**2 + 13*Y - 5 = 0",
+            "5*Y**4 + 6*Y**3 + 5*Y**2 + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 4,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 4
+        }
+      ]
+    },
+    "T_0_1_2_5": {
+      "parameters": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "z_symmetry_class_distinct_from_baseline": true,
+      "algebraic_degree": 6,
+      "generic_topological_degree": 3,
+      "homogeneous_polynomials_XYZ": [
+        "X**4*Y*Z - 5*X**3*Y*Z**2 + X**2*Y**2*Z**2 + 3*X**2*Y*Z**3 + X*Y**3*Z**2 + 2*X*Y**2*Z**3 + X*Y*Z**4 - Y**5*Z - Y**4*Z**2 + Y**3*Z**3 + Y**2*Z**4",
+        "-X**5*Z + X**4*Z**2 - X**3*Y*Z**2 + X**3*Z**3 - X**2*Y**2*Z**2 + 2*X**2*Y*Z**3 - X**2*Z**4 + X*Y**4*Z + 5*X*Y**3*Z**2 + 3*X*Y**2*Z**3 - X*Y*Z**4",
+        "X**6 + 2*X**5*Y - X**5*Z + 3*X**4*Y**2 - X**4*Y*Z - X**4*Z**2 + 4*X**3*Y**3 + X**3*Z**3 + 3*X**2*Y**4 + 6*X**2*Y**2*Z**2 - X**2*Y*Z**3 + 2*X*Y**5 + X*Y**4*Z + X*Y**2*Z**3 + Y**6 + Y**5*Z - Y**4*Z**2 - Y**3*Z**3"
+      ],
+      "homogeneous_polynomials_XYZ_factored_Q": [
+        "Y*Z*(X - Y - Z)*(X**3 + X**2*Y - 4*X**2*Z + X*Y**2 - 2*X*Y*Z - X*Z**2 + Y**3 - Y*Z**2)",
+        "-X*Z*(X - Y - Z)*(X**3 + X**2*Y + X*Y**2 + 2*X*Y*Z - X*Z**2 + Y**3 + 4*Y**2*Z - Y*Z**2)",
+        "(X**2 + X*Z + Y**2 - Y*Z)*(X**4 + 2*X**3*Y - 2*X**3*Z + 2*X**2*Y**2 - 2*X**2*Y*Z + X**2*Z**2 + 2*X*Y**3 + 2*X*Y**2*Z + Y**4 + 2*Y**3*Z + Y**2*Z**2)"
+      ],
+      "jacobian_lead_const": "-6",
+      "jacobian_Q_factors": [
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "polynomial_Q": "Z"
+        },
+        {
+          "degree": 1,
+          "multiplicity": 1,
+          "polynomial_Q": "X - Y - Z"
+        },
+        {
+          "degree": 3,
+          "multiplicity": 1,
+          "polynomial_Q": "X**3 - X**2*Y - 4*X**2*Z + X*Y**2 - 2*X*Y*Z - X*Z**2 - Y**3 - 4*Y**2*Z + Y*Z**2"
+        },
+        {
+          "degree": 4,
+          "multiplicity": 1,
+          "polynomial_Q": "X**4 + 2*X**3*Y - 2*X**3*Z + 2*X**2*Y**2 - 2*X**2*Y*Z + X**2*Z**2 + 2*X*Y**3 + 2*X*Y**2*Z + Y**4 + 2*Y**3*Z + Y**2*Z**2"
+        },
+        {
+          "degree": 6,
+          "multiplicity": 1,
+          "polynomial_Q": "X**6 + 2*X**5*Y + 3*X**4*Y**2 - 2*X**4*Z**2 + 4*X**3*Y**3 - 4*X**3*Y*Z**2 + 3*X**2*Y**4 + 8*X**2*Y**2*Z**2 + X**2*Z**4 + 2*X*Y**5 - 4*X*Y**3*Z**2 + 2*X*Y*Z**4 + Y**6 - 2*Y**4*Z**2 + Y**2*Z**4"
+        }
+      ],
+      "contracted_curves_over_C": [
+        {
+          "degree": 1,
+          "equation": "Z = 0",
+          "image_point": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 1,
+          "equation": "X - Y - Z = 0",
+          "image_point": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 2,
+          "equation": "X**2 + X*Y*(1 - I) - X*Z - I*Y**2 - I*Y*Z = 0",
+          "image_point": "[1 : I : 0]"
+        },
+        {
+          "degree": 2,
+          "equation": "X**2 + X*Y*(1 + I) - X*Z + I*Y**2 + I*Y*Z = 0",
+          "image_point": "[1 : -I : 0]"
+        },
+        {
+          "degree": 3,
+          "equation": "X**3 + X**2*Y + X*Y**2 - 2*sqrt(3)*I*X*Y*Z - X*Z**2 + Y**3 - Y*Z**2 = 0",
+          "image_point": "[-1/2 + sqrt(3)*I/2 : 1/2 + sqrt(3)*I/2 : 1]"
+        },
+        {
+          "degree": 3,
+          "equation": "X**3 + X**2*Y + X*Y**2 + 2*sqrt(3)*I*X*Y*Z - X*Z**2 + Y**3 - Y*Z**2 = 0",
+          "image_point": "[-1/2 - sqrt(3)*I/2 : 1/2 - sqrt(3)*I/2 : 1]"
+        }
+      ],
+      "indeterminacy_point_count": 14,
+      "indeterminacy_multiplicity_sum": 33,
+      "bezout_identity_check": "33 + 3 = 36",
+      "indeterminacy_orbits_Q": [
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X + Y = 0"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 4,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=0",
+          "defining_equations_Q": [
+            "Z = 0",
+            "X**2 + Y**2 = 0"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 4,
+          "orbit_multiplicity_sum": 8
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y - 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 1
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 4,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X + 1 = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 1
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X - 1 = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 4,
+          "orbit_multiplicity_sum": 4
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X = 0",
+            "Y = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 1,
+          "multiplicity_per_point": 5,
+          "orbit_multiplicity_sum": 5
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "X - Y - 1 = 0",
+            "Y**2 + Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 2,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 2
+        },
+        {
+          "chart": "Z=1",
+          "defining_equations_Q": [
+            "5*X - Y**3 - 4*Y**2 - 3*Y + 2 = 0",
+            "Y**4 + 6*Y**3 + 11*Y**2 - 6*Y + 1 = 0",
+            "Z = 1"
+          ],
+          "orbit_size": 4,
+          "multiplicity_per_point": 1,
+          "orbit_multiplicity_sum": 4
+        }
+      ]
+    }
+  },
+  "C2k_RS_uniform_family": {
+    "(0, 1, 2, 4)": {
+      "parameters": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "valid_k_range": "all k >= 4 (also k=3 on R_zeta-normalized hexagons for (0,1,2,4))",
+      "eigen_coordinates_definition": "R_zeta([U:V:W]) = [zeta*U : zeta^(-1)*V : W], v_{2j+1}=[zeta^j:zeta^(-j):1], v_{2j+2}=[zeta^j*U:zeta^(-j)*V:W]",
+      "algebraic_degree_UVW": 5,
+      "homogeneous_polynomials_UVW_factored": [
+        "U*z*(U + V*z**3 - W*z**3 - W)*(U + V*z**2 + V*z - V - W*z**2 - W*z)*(U*V*z + U*V - U*W*z + V*W*z**3 - V*W*z**2 - V*W*z)",
+        "-V*(U + V*z**3 - W*z**3 - W)*(U*z**2 - U*z - U - V*z**2 + W*z + W)*(U*V*z**3 + U*V*z**2 - U*W*z**2 - U*W*z + U*W - V*W*z**2)",
+        "-W*z*(U*V*z**3 + U*V - U*W*z**2 - V*W*z)*(U + V*z**2 + V*z - V - W*z**2 - W*z)*(U*z**2 - U*z - U - V*z**2 + W*z + W)"
+      ],
+      "jacobian_contracted_factors_QzUVW": [
+        {
+          "degree_UVW": 1,
+          "multiplicity_in_detDF": 1,
+          "factor": "U + V*z**3 - W*z**3 - W"
+        },
+        {
+          "degree_UVW": 1,
+          "multiplicity_in_detDF": 1,
+          "factor": "U + V*z**2 + V*z - V - W*z**2 - W*z"
+        },
+        {
+          "degree_UVW": 1,
+          "multiplicity_in_detDF": 1,
+          "factor": "U*z**2 - U*z - U - V*z**2 + W*z + W"
+        }
+      ],
+      "jacobian_residual_degree_UVW": 9,
+      "jacobian_residual_z2_specialization_factors": [
+        "324*U**6*V**3 - 504*U**6*V**2*W + 252*U**6*V*W**2 - 40*U**6*W**3 - 9*U**5*V**3*W - 36*U**5*V**2*W**2 + 6*U**5*V*W**3 - 27216*U**4*V**5 + 84132*U**4*V**4*W - 105570*U**4*V**3*W**2 + 66774*U**4*V**2*W**3 - 20826*U**4*V*W**4 + 2520*U**4*W**5 - 51840*U**3*V**6 + 245664*U**3*V**5*W - 455580*U**3*V**4*W**2 + 434807*U**3*V**3*W**3 - 227790*U**3*V**2*W**4 + 61416*U**3*V*W**5 - 6480*U**3*W**6 + 40320*U**2*V**6*W - 166608*U**2*V**5*W**2 + 267096*U**2*V**4*W**3 - 211140*U**2*V**3*W**4 + 84132*U**2*V**2*W**5 - 13608*U**2*V*W**6 + 96*U*V**5*W**3 - 288*U*V**4*W**4 - 36*U*V**3*W**5 - 2560*V**6*W**3 + 8064*V**5*W**4 - 8064*V**4*W**5 + 2592*V**3*W**6^1"
+      ],
+      "contracted_curves_UVW": [
+        {
+          "degree": 1,
+          "equation": "U + V*z**3 - W*z**3 - W = 0",
+          "image_point_UVW": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 1,
+          "equation": "U + V*z**2 + V*z - V - W*z**2 - W*z = 0",
+          "image_point_UVW": "[0 : 1 : 0]"
+        },
+        {
+          "degree": 1,
+          "equation": "U*z**2 - U*z - U - V*z**2 + W*z + W = 0",
+          "image_point_UVW": "[1 : 0 : 0]"
+        }
+      ]
+    },
+    "(0, 1, 2, 5)": {
+      "parameters": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "valid_k_range": "all k >= 4 (also k=3 on R_zeta-normalized hexagons for (0,1,2,4))",
+      "eigen_coordinates_definition": "R_zeta([U:V:W]) = [zeta*U : zeta^(-1)*V : W], v_{2j+1}=[zeta^j:zeta^(-j):1], v_{2j+2}=[zeta^j*U:zeta^(-j)*V:W]",
+      "algebraic_degree_UVW": 6,
+      "homogeneous_polynomials_UVW_factored": [
+        "z*(U**2*z + U**2 - U*W*z**3 - U*W*z**2 - U*W*z + V*W*z**5)*(U*V*z**2 + U*V*z + U*V - U*W*z**2 - U*W*z - V**2)*(U*V*z**3 + U*V*z**2 + U*V*z + U*V - U*W*z**3 - U*W*z**2 - U*W*z - V*W*z**2 - V*W*z - V*W + W**2*z**2 + W**2*z)",
+        "-(U*W + V**2*z**5 + V**2*z**4 - V*W*z**4 - V*W*z**3 - V*W*z**2)*(U**2*z**2 - U*V*z**2 - U*V*z - U*V + V*W*z + V*W)*(U*V*z**3 + U*V*z**2 + U*V*z + U*V - U*W*z**3 - U*W*z**2 - U*W*z - V*W*z**2 - V*W*z - V*W + W**2*z**2 + W**2*z)",
+        "-z*(U**2*z**2 - U*V*z**2 - U*V*z - U*V + V*W*z + V*W)*(U*V*z**2 + U*V*z + U*V - U*W*z**2 - U*W*z - V**2)*(-U*V*z**3 - U*V*z**2 + U*W*z**2 + U*W*z + U*W + V*W*z**5 + V*W*z**4 + V*W*z**3 - W**2*z**4 - W**2*z**3 - W**2*z**2 - W**2*z)"
+      ],
+      "jacobian_contracted_factors_QzUVW": [
+        {
+          "degree_UVW": 2,
+          "multiplicity_in_detDF": 1,
+          "factor": "U*V*z**3 + U*V*z**2 + U*V*z + U*V - U*W*z**3 - U*W*z**2 - U*W*z - V*W*z**2 - V*W*z - V*W + W**2*z**2 + W**2*z"
+        },
+        {
+          "degree_UVW": 2,
+          "multiplicity_in_detDF": 1,
+          "factor": "U*V*z**2 + U*V*z + U*V - U*W*z**2 - U*W*z - V**2"
+        },
+        {
+          "degree_UVW": 2,
+          "multiplicity_in_detDF": 1,
+          "factor": "U**2*z**2 - U*V*z**2 - U*V*z - U*V + V*W*z + V*W"
+        }
+      ],
+      "jacobian_residual_degree_UVW": 9,
+      "jacobian_residual_z2_specialization_factors": [
+        "5724*U**6*V**3 - 8604*U**6*V**2*W + 3828*U**6*V*W**2 - 568*U**6*W**3 - 4212*U**5*V**4 - 35595*U**5*V**3*W + 62562*U**5*V**2*W**2 - 31530*U**5*V*W**3 + 5412*U**5*W**4 - 46656*U**4*V**5 + 194292*U**4*V**4*W - 127230*U**4*V**3*W**2 - 77406*U**4*V**2*W**3 + 85998*U**4*V*W**4 - 19404*U**4*W**5 + 260928*U**3*V**6 - 582480*U**3*V**5*W + 272760*U**3*V**4*W**2 + 21737*U**3*V**3*W**3 + 136380*U**3*V**2*W**4 - 145620*U**3*V*W**5 + 32616*U**3*W**6 - 310464*U**2*V**6*W + 687984*U**2*V**5*W**2 - 309624*U**2*V**4*W**3 - 254460*U**2*V**3*W**4 + 194292*U**2*V**2*W**5 - 23328*U**2*V*W**6 + 173184*U*V**6*W**2 - 504480*U*V**5*W**3 + 500496*U*V**4*W**4 - 142380*U*V**3*W**5 - 8424*U*V**2*W**6 - 36352*V**6*W**3 + 122496*V**5*W**4 - 137664*V**4*W**5 + 45792*V**3*W**6^1"
+      ],
+      "contracted_curves_UVW": [
+        {
+          "degree": 2,
+          "equation": "U*V*z**3 + U*V*z**2 + U*V*z + U*V - U*W*z**3 - U*W*z**2 - U*W*z - V*W*z**2 - V*W*z - V*W + W**2*z**2 + W**2*z = 0",
+          "image_point_UVW": "[0 : 0 : 1]"
+        },
+        {
+          "degree": 2,
+          "equation": "U*V*z**2 + U*V*z + U*V - U*W*z**2 - U*W*z - V**2 = 0",
+          "image_point_UVW": "[0 : 1 : 0]"
+        },
+        {
+          "degree": 2,
+          "equation": "U**2*z**2 - U*V*z**2 - U*V*z - U*V + V*W*z + V*W = 0",
+          "image_point_UVW": "[1 : 0 : 0]"
+        }
+      ]
+    }
+  }
+}
